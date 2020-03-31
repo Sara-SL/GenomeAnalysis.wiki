@@ -7,5 +7,6 @@
 
 31-03-2020
 
-1h
+2h
 * Organized my wiki and created all pages 
+* Realized that I had created symbolic links to /proj/g2020008/2_Eckalbar_2016/sel4 and not /proj/g2020008/nobackup/private/2_Eckalbar_2016/sel4 so I learned how to remove soft links and created a new one. Also added softlink to sel4_NW_015503979.fna.gz which is the contig that correspond to the selected subset of the reads(sel4).
