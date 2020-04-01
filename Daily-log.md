@@ -13,4 +13,9 @@
 
 2h 
 * Tried to figure out how to run fastqc
-* Run fastQC on wgs data by creating a script  
+* Run fastQC on wgs data by creating a script
+
+01-04-2020
+
+1h
+* renamed the wgs_data and rna_seq_data by creating new softlinks. Renamed by hand. 
