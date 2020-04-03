@@ -26,4 +26,8 @@
 * run FastQC on wgs_data, raw rna_seq_data and trimmed rna_seq_data by using the fastqc*.sh scripts
 * started looking at the output files.   
 
+03-04-2020 
+
+2h 
+* Working on project plan after feedback
 
