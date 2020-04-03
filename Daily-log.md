@@ -28,6 +28,7 @@
 
 03-04-2020 
 
-2h 
+2,5h 
 * Working on project plan after feedback
+* Starting writing method for QC
 
