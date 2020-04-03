@@ -32,3 +32,8 @@
 * Revised my project plan after feedback
 * Starting writing method for QC
 
+4h 
+* Run MultiQC on fastqc_wgs, trimmed fastqc_rna_seq and raw fastqc_rna_seq
+* Trimmed raw data using Trimmomatic
+* run FastQC on trimmed raw data 
+* Compared FastQC output of the raw rna_seq data and the newly trimmed rna_seq, looked better. 
