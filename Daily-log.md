@@ -37,3 +37,13 @@
 * Trimmed raw data using Trimmomatic
 * run FastQC on trimmed raw data 
 * Compared FastQC output of the raw rna_seq data and the newly trimmed rna_seq, looked better. 
+
+07-04-2020
+
+3h
+* Started looking into how to write the config file to the SOAPdenovo software. 
+
+14-04-2020
+
+2h
+* Started writing on the result and discussion on the 1.Preprocessing page
