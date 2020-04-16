@@ -51,4 +51,9 @@
 15-04-2020
 
 4h 
-* Wrote SOAPdenovo config file and tried to run SOAPdenovo
+* Wrote SOAPdenovo config file and tried to run SOAPdenovo-127mer didn't work
+
+16-04-2020
+
+0,5h 
+* Run SOAPdenovo-63mer and pushed result to git. Took long time to push to git since big files.   
