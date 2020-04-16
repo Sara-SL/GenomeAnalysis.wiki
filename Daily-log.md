@@ -56,4 +56,4 @@
 16-04-2020
 
 0,5h 
-* Run SOAPdenovo-63mer and pushed result to git. Took long time to push to git since big files.   
+* Run SOAPdenovo-63mer and pushed result to git. Took long time to push to git since big files. Some files could not be pushed since they were "larger than GitHub's recommended maximum file size of 50.00 MB" or "exceeds GitHub's file size limit of 100.00 MB". 
