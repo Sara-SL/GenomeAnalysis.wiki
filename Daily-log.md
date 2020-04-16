@@ -47,3 +47,8 @@
 
 2h
 * Started writing on the result and discussion on the 1.Preprocessing page
+
+15-04-2020
+
+4h 
+* Wrote SOAPdenovo config file and tried to run SOAPdenovo
