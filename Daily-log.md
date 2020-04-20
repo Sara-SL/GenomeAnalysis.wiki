@@ -61,4 +61,4 @@
 17-04-2020
 
 4h 
-* tried to run mummer plot but didn't work for some reason
+* Run Nucmer and tried to run mummerplot but didn't work for some reason
