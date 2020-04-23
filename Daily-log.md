@@ -72,3 +72,11 @@
 
 2,5h 
 * Run different MUMmerplot jobs and rearranged in my repository to get a better structure for multiple runs and outputs.  
+
+4h 
+
+* Run MUMmerplot with --layout and --filter and finally got a good result
+* Wrote a python script to clean the data of short contigs
+* Cleaned the .contig file and the .scafSeq file using the python script. 
+* Run Nucmer and MUMmerplot on the cleaned data 
+* Looked at the plots from MUMmerplot
