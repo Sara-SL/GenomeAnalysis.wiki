@@ -62,3 +62,13 @@
 
 4h 
 * Run Nucmer and tried to run mummerplot but didn't work for some reason
+
+21 -04-2020
+
+0,5h 
+* Run MUMmerplot job with increased batch job time (took 3,5 h) and looked at output plot, looked weird. 
+
+23-04-2020
+
+2,5h 
+* Run different MUMmerplot jobs and rearranged in my repository to get a better structure for multiple runs and outputs.  
