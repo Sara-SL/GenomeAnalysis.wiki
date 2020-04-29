@@ -84,7 +84,7 @@
 25-04-2020 
 
 2h 
-* updated my wiki a bit 
+* Wrote method and tart of result on 2_Genome_assembly wiki page 
 
 28-04-2020
 
