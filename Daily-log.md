@@ -80,3 +80,18 @@
 * Cleaned the .contig file and the .scafSeq file using the python script. 
 * Run Nucmer and MUMmerplot on the cleaned data 
 * Looked at the plots from MUMmerplot
+
+25-04-2020 
+
+2h 
+* updated my wiki a bit 
+
+28-04-2020
+
+4h
+* Planed to run trinity but ended up running Bowtie and Tophoat instead to later use the output in trinity as genome_guided trinity. 
+
+29-04-2020
+
+4h
+* runt trinity with the output from tophat
