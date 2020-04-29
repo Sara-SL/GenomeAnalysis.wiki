@@ -83,7 +83,7 @@
 
 25-04-2020 
 
-2h 
+3h 
 * Wrote method and tart of result on 2. DNA assembly wiki page 
 
 28-04-2020
