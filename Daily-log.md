@@ -95,3 +95,24 @@
 
 4h
 * runt trinity with the output from tophat
+* started looking into how to run Maker
+* tried to run the first step about CEGMA in [this](https://github.com/sujaikumar/assemblage/blob/master/README-annotation.md) tutorial - didn't work. 
+
+
+04-05-2020
+
+4h 
+* tried to run the first step about CEGMA in [this](https://github.com/sujaikumar/assemblage/blob/master/README-annotation.md) tutorial again - didn't work.
+* started looking in to [this](https://reslp.github.io/blog/My-MAKER-Pipeline/) tutorial instead 
+* run the steps 1-5 in that tutorial
+
+08-05-2020
+
+4h 
+* Since UPPMAX was down I couldn't run softwares. Instead I prepared as much as I could to be able to run step 6 as soon as UPPMAX was up and running again. E.g. created the different perl scripts and a batch script to run everything in step 6. 
+* worked on my wiki
+
+10-05-2020
+* UPPMAX still down... 
+
+
