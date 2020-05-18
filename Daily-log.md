@@ -115,4 +115,26 @@
 10-05-2020
 * UPPMAX still down... 
 
+11-05-2020
 
+4h 
+* Started looking into EggNOG and htseq a bit 
+* UPPMAX started working again, so I kept running maker 
+
+14-05-2020
+
+4h 
+* Struggled with running maker
+
+15-05-2020
+
+4h 
+* Tried to figure out how to run htseq
+* Got a lot of errors but eventually succeed to run Htseq after I had separated paired and single end reads. 
+
+18-05-2020
+
+7h 
+* Tried to figure out how to interpret my htseq output
+* Wrote a python script to count features
+* Run tophat for each sample (18 times)
