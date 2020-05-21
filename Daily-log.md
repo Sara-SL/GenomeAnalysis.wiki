@@ -138,3 +138,8 @@
 * Tried to figure out how to interpret my htseq output
 * Wrote a python script to count features
 * Run tophat for each sample (18 times)
+
+20-05-2020
+
+7h 
+* Wrote R script for differential expression analysis
