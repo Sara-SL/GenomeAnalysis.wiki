@@ -143,3 +143,9 @@
 
 7h 
 * Wrote R script for differential expression analysis
+
+
+24-05-2020
+
+1,5 h
+* Worked on my wiki
