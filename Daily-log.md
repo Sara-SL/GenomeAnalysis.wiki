@@ -147,5 +147,5 @@
 
 24-05-2020
 
-1,5 h
+3,5 h
 * Worked on my wiki
