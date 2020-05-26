@@ -4,7 +4,7 @@ When I started the project and wrote my project plan I had no idea of how to run
 
 * **"Is Mnat.v1 a reliable substrate for subsequent genomic analyses?"** Same goes for this question. 
 
-* **"What gene expression differences can be involved in the morphological divergence in bat limb development?"** The genes that differ between forelimb and hindlimb could be involved since the forelimb and hindlimb developes so differently but even better would be to look into the different development stages, which I have not done in this studie. 
+* **"What gene expression differences can be involved in the morphological divergence in bat limb development?"** The genes that differ between forelimb and hindlimb could be involved since the forelimb and hindlimb develops so differently but even better would be to look into the different development stages, which I have not done in this studie. 
 
 * **How does the transcriptome differ in bat forelimb and hindlimb?** I have found 22 genes of intresset that differ between forelimb and hindlimb. Though to keep in mind that this is just a very small subset of the whole data so there are for sure a greater variation in in bat forelimb and hindlimb than was found in this studie.
 
